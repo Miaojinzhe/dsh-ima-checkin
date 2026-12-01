@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ima check-in",
+    "description": "Claim ima daily login reward credits automatically. An \"ima check-in\" entry in the left sidebar opens a panel to configure credentials, toggle the schedule, set check-in time, view today/week progress and check in manually. Credentials are stored in the DSH credential store with automatic token refresh.",
+    "detail": "docs/DETAIL.md"
+  }
+}

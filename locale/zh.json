@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ima 签到",
+    "description": "每天自动领取 ima 每日登录福利算力。左侧栏有「ima 签到」入口：配置凭据、开关与签到时间、查看今日/本周进度并手动立即签到。凭据写入 DSH 凭据库，token 到期自动续期。",
+    "detail": "docs/DETAIL.md"
+  }
+}

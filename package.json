@@ -1,0 +1,44 @@
+{
+  "name": "dsh-ima-checkin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ima 每日签到领算力：左侧栏入口，后台定时自动签到、状态进度与凭据管理",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/host.js",
+    "lib/ima-api.js",
+    "lib/checkin.js",
+    "lib/checkin-store.js",
+    "lib/checkin-scheduler.js",
+    "lib/desktop-sync.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ],
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.2.0 <0.3.0"
+  }
+}
