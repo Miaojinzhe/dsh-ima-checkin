@@ -1,6 +1,14 @@
-# dsh-ima-checkin
+# dsh-ima-checkin — ima 每日签到领算力
 
 DeepSeek Harness 插件：**ima（ima.qq.com）每日签到自动领取算力**，带左侧栏入口面板。
+
+## 安装方法
+
+1. 打开 DeepSeek Harness 的「插件」页面，点击「添加插件」。
+2. 填入本仓库地址：`https://github.com/Miaojinzhe/dsh-ima-checkin`
+3. 安装完成后在插件列表中启用，重启或刷新后左侧栏出现「ima 签到」入口。
+
+> 也可在任意支持 DSH 插件的会话中让智能体执行：`plugin_manager install_bundle`，target 填本地仓库目录。
 
 ## 功能
 
